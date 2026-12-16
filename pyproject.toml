@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-a2a-agent-governance-portal"
+version = "0.1.0"
+description = "Unified MCP + A2A agent governance portal tracking agent inventory, access policies, and security incidents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+dependencies = []
+
+[project.scripts]
+agent-governance = "agent_governance.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_governance*"]
