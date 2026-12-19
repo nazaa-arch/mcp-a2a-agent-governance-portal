@@ -1,5 +1,7 @@
 # MCP + A2A Unified Agent Governance Portal
 
+[![CI](https://github.com/nazaa-arch/mcp-a2a-agent-governance-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/mcp-a2a-agent-governance-portal/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A ready-to-use MVP control plane for governing **Model Context Protocol (MCP)** tool servers and **Agent-to-Agent (A2A)** agents under Linux Foundation Agentic AI Foundation (AAIF) standards, combining unified agent inventory, GitLab 19.6-style namespace access policies, and security incident containment.
 
 ## Key Features
